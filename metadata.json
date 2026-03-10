@@ -1,0 +1,8 @@
+{
+  "name": "Copy of SecureDoc AI",
+  "description": "An intelligent, secure document management system featuring role-based access, AI-powered classification, and comprehensive audit trails.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
